@@ -280,6 +280,8 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
   .hero-copy p { font-size: .9rem; text-align: left; }
   .text-link { justify-content: center; }
   .hero-art { min-height: 370px; margin-top: -5px; transform: scale(.79); }
+  .hero-art .orbit { width: min(345px, 68vw); }
+  .hero-art .orbit-outer { width: min(405px, 78vw); }
   .scroll-cue { bottom: 12px; }
   .appreciation-grid { grid-template-columns: 1fr; gap: 11px; }
   .appreciation-card { min-height: 185px; padding: 21px; }
