@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs><radialGradient id="a"><stop stop-color="#6251a5" stop-opacity=".8"/><stop offset="1" stop-color="#07152f"/></radialGradient></defs>
+  <rect width="1200" height="630" fill="url(#a)"/>
+  <circle cx="972" cy="166" r="180" fill="#9278d8" opacity=".12"/>
+  <g fill="#c7d5ff"><circle cx="132" cy="110" r="2"/><circle cx="256" cy="496" r="3"/><circle cx="1018" cy="438" r="2"/><circle cx="764" cy="92" r="2"/></g>
+  <text x="600" y="270" text-anchor="middle" fill="#f4f2ff" font-family="Georgia,serif" font-size="68">A Little Universe</text>
+  <text x="600" y="350" text-anchor="middle" fill="#c7d5ff" font-family="Georgia,serif" font-style="italic" font-size="54">Called You</text>
+  <text x="600" y="430" text-anchor="middle" fill="#c7d5ff" font-family="Arial,sans-serif" font-size="20" letter-spacing="4">A LITTLE CORNER OF THE UNIVERSE, MADE ESPECIALLY FOR CHA</text>
+</svg>
